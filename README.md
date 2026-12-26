@@ -119,7 +119,7 @@ jobs:
         id: generate_app_token
         uses: actions/create-github-app-token@v2
         with:
-          app-id:       ${{ secrets.GH_APP_ID }}
+          client-id:    ${{ vars.GH_CLIENT_ID }}
           private-key:  ${{ secrets.GH_PRIVATE_KEY }}
           owner:        "username"
           repositories: "reponame"
